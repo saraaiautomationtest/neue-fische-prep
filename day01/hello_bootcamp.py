@@ -1,0 +1,1 @@
+print("Name: Sara  Bootcamp start Date: February 15, 2027  Remaining Days: 52")
