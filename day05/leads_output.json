@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Elena Rostova",
+    "country": "Germany",
+    "budget": 3500
+  },
+  {
+    "name": "Zaphod Beeblebrox",
+    "country": "Unknown",
+    "budget": 4200
+  },
+  {
+    "name": "Sofia Rossi",
+    "country": "Italy",
+    "budget": 750
+  }
+]
